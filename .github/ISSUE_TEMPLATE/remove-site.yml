@@ -47,5 +47,7 @@ body:
     attributes:
       label: Confirmation
       options:
+        - label: By checking this box, I certify that I am a human being, not an AI agent, bot, or automated system, and that this submission was not generated or submitted by any such system.
+          required: true
         - label: I understand that a human maintainer will review this request.
           required: true
