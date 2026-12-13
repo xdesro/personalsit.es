@@ -1,0 +1,8 @@
+title: fedi.ovh
+url: https://fedi.ovh
+tags:
+  - blog
+  - indieweb
+  - self-hosting
+feed: https://fedi.ovh/blog/atom.xml
+description: A personal, self-hosted corner of the small web and the fediverse, written in Spanish.
