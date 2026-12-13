@@ -28,13 +28,13 @@
   "dependencies": {
     "@11ty/eleventy": "^3.1.8",
     "@11ty/eleventy-plugin-rss": "^3.1.0",
-    "@aws-sdk/client-s3": "^3.1167.0",
+    "@aws-sdk/client-s3": "^3.1180.0",
     "ajv": "^8.20.0",
     "ajv-formats": "^3.0.1",
     "capture-website": "^5.1.0",
     "cloudinary": "^2.11.0",
     "filenamify-url": "^4.0.0",
-    "html-minifier": "^5.1.0",
-    "js-yaml": "^5.5.0"
+    "html-minifier": "^5.5.3",
+    "js-yaml": "^5.6.0"
   }
 }
